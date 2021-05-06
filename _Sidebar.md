@@ -1,0 +1,12 @@
+- [Home](https://github.com/fernandoescolar/RoutingRecords/wiki)
+- [Why record?](https://github.com/fernandoescolar/RoutingRecords/wiki/Why-record%3F)
+- [Quick start](https://github.com/fernandoescolar/RoutingRecords/wiki/Quick-start)
+- Tools
+  - [Route types](https://github.com/fernandoescolar/RoutingRecords/wiki/Route-types)
+  - [HttpRequest extensions](https://github.com/fernandoescolar/RoutingRecords/wiki/HttpRequest-extensions)
+  - [HttResponse extensions](https://github.com/fernandoescolar/RoutingRecords/wiki/HttResponse-extensions)
+  - [ApiApp](https://github.com/fernandoescolar/RoutingRecords/wiki/ApiApp)
+- [CRUD Example](https://github.com/fernandoescolar/RoutingRecords/wiki/CRUD-Example)
+- [Authorization](https://github.com/fernandoescolar/RoutingRecords/wiki/Authorization)
+- [Benchmarks](https://github.com/fernandoescolar/RoutingRecords/wiki/Benchmarks)
+
