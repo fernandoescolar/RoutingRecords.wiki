@@ -73,3 +73,18 @@ And these are the average values we have obtained:
 |            |            |           |          |          |       |         |        |        |       |           |
 |    Get_Mvc |        Get |  71.98 us | 1.404 us | 1.617 us |  1.00 |    0.00 | 0.6104 |      - |     - |  13.01 KB |
 | Get_Routes |        Get |  55.97 us | 1.093 us | 1.023 us |  0.78 |    0.03 | 0.5493 |      - |     - |  10.96 KB |
+
+
+Legends:
+
+- **Categories** : All categories of the corresponded method, class, and assembly
+- **Mean**       : Arithmetic mean of all measurements
+- **Error**      : Half of 99.9% confidence interval
+- **StdDev**     : Standard deviation of all measurements
+- **Ratio**      : Mean of the ratio distribution ([Current]/[Baseline])
+- **RatioSD**    : Standard deviation of the ratio distribution ([Current]/[Baseline])
+- **Gen 0**      : GC Generation 0 collects per 1000 operations
+- **Gen 1**      : GC Generation 1 collects per 1000 operations
+- **Gen 2**      : GC Generation 2 collects per 1000 operations
+- **Allocated**  : Allocated memory per single operation (managed only, inclusive, 1KB = 1024B)
+- **1 us**       : 1 Microsecond (0.000001 sec)
